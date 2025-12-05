@@ -1,4 +1,4 @@
-## 1. Enable API and Create Service Account
+## 1. Enable API and Create Service Accounts
 
 To get started using Analytics Reporting API v4, you need to first use the setup tool, which guides you through creating a project in the Google API Console, enabling the API, and creating credentials.
 
