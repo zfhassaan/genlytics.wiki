@@ -1,5 +1,3 @@
-# Genlytics Wiki
-
 Welcome to the Genlytics Wiki! This wiki contains comprehensive documentation for using, configuring, and contributing to Genlytics.
 
 ## Quick Links
