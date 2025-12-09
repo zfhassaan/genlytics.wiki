@@ -33,9 +33,12 @@ Genlytics is a powerful Google Analytics 4 (GA4) package for Laravel that provid
 
 ## Getting Started
 
-1. [[Installation-Guide|Install Genlytics]]
-2. [[Configuration-Guide|Configure your credentials]]
-3. [[Usage-Guide|Start using Genlytics]]
+- [[Installation-Guide|Installation Guide]]
+- [[Configuration-Guide|Configuration Guide]]
+- [[Usage-Guide|Usage Guide]]
+- [[How-to-Release|How to Release]]
+- [[Troubleshooting|Troubleshooting]]
+- [[Contributing|Contributing Guide]]
 
 ## Support
 
