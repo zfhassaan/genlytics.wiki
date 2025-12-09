@@ -1,12 +1,13 @@
 Welcome to the Genlytics Wiki! This wiki contains comprehensive documentation for using, configuring, and contributing to Genlytics.
 
 ## Quick Links
-- [Installation Guide](https://github.com/zfhassaan/genlytics/wiki/Installation-Guide)
-- [Configuration Guide](https://github.com/zfhassaan/genlytics/wiki/Configuration-Guide)
-- [Usage Guide](https://github.com/zfhassaan/genlytics/wiki/Usage-Guide)
-- [How to Release](https://github.com/zfhassaan/genlytics/wiki/How-to-Release)
-- [Troubleshooting](https://github.com/zfhassaan/genlytics/wiki/Troubleshooting)
-- [Contributing Guide](https://github.com/zfhassaan/genlytics/wiki/Contributing)
+
+- [[Installation-Guide|Installation Guide]]
+- [[Configuration-Guide|Configuration Guide]]
+- [[Usage-Guide|Usage Guide]]
+- [[How-to-Release|How to Release]]
+- [[Troubleshooting|Troubleshooting]]
+- [[Contributing|Contributing Guide]]
 
 ## What is Genlytics?
 
